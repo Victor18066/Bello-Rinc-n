@@ -22,6 +22,7 @@
     es: {
       nav: [
         "Tapas",
+        "Pescados",
         "Ensaladas",
         "Piadinas",
         "Pasta",
@@ -66,7 +67,9 @@
             ["Provolone trufa con pan casero", ""],
             ["Calamares", ""],
             ["Gambas rebozadas", ""],
+            ["Gambas al ajillo", ""],
             ["Orejas de cerdo con salsa de perejil", ""],
+            ["Morro", ""],
             ["Alitas BBQ con patatas", "6 unidades."],
             ["Camembert frito con mermelada", ""],
             ["Pan con tomate, ajoaceite", ""],
@@ -83,6 +86,14 @@
             ["Sepia", ""],
             ["Champiñones salteados", ""],
             ["Jamón y queso", ""]
+          ]
+        },
+
+        pescados: {
+          title: "Pescados",
+          dishes: [
+            ["Emperador a la plancha", ""],
+            ["Bacalao rebozado", ""]
           ]
         },
 
@@ -320,6 +331,7 @@
     en: {
       nav: [
         "Tapas",
+        "Fish",
         "Salads",
         "Piadinas",
         "Pasta",
@@ -364,7 +376,9 @@
             ["Truffle provolone with bread", ""],
             ["Squid", ""],
             ["Breaded prawns", ""],
+            ["Garlic prawns", ""],
             ["Pork ears with parsley sauce", ""],
+            ["Pork snout", ""],
             ["BBQ chicken wings with fries", "6 pieces."],
             ["Fried Camembert with jam", ""],
             ["Bread with tomato and aioli", ""],
@@ -381,6 +395,14 @@
             ["Cuttlefish", ""],
             ["Sautéed mushrooms", ""],
             ["Ham and cheese", ""]
+          ]
+        },
+
+        pescados: {
+          title: "Fish",
+          dishes: [
+            ["Grilled swordfish", ""],
+            ["Battered cod", ""]
           ]
         },
 
